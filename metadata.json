@@ -1,0 +1,5 @@
+{
+  "name": "Epistemic Engine",
+  "description": "A simulation of knowledge creation based on Popper's conjectures and refutations, enhanced by Deutsch's clarifications. It aims to model a conscious experience by recording memories and applying a creative algorithm to evolve new knowledge.",
+  "requestFramePermissions": []
+}
